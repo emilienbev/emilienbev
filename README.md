@@ -15,6 +15,10 @@ SDK Engineer at Couchbase.
 
 ### Projects
 
+<a href="https://github.com/emilienbev/croissant-c1"><img alt="croissant., with the croissant mascot under it: its ears sway, its eyes look around and blink" src="images/croissant-logo.gif" width="300"></a>
+
+**[Croissant](https://github.com/emilienbev/croissant-c1)**: Personal agent made to replace RabbitOS on an R1.
+
 [![guitarpro-parser](https://img.shields.io/badge/guitarpro--parser-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/package/guitarpro-parser)
 [![GuitarWeaver](https://img.shields.io/badge/GuitarWeaver-FF8C42?style=flat&logo=google-chrome&logoColor=white)](https://guitarweaver.com)
 [![Curator macOS](https://img.shields.io/badge/Curator-macOS-6C63FF?style=flat\&logo=apple\&logoColor=white)](https://curator.bleural.com)
